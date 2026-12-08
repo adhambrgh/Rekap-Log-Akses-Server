@@ -1,0 +1,9 @@
+2026-07-06 08:01:12 GET /api/users 200 120ms
+2026-07-06 08:01:45 POST /api/login 200 340ms
+2026-07-06 08:15:03 GET /api/users 500 900ms
+2026-07-06 08:20:10 GET /api/products 200 80ms
+2026-07-06 09:02:33 GET /api/products 404 45ms
+ERROR koneksi terputus
+2026-07-06 10:10:00 POST /api/login 401 200ms
+2026-07-06 09:30:15 GET /api/users 200 160ms
+2026-07-06 09:45:50 GET /api/products 200 100ms
