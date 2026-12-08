@@ -1,6 +1,6 @@
 # Rekap Log Akses Server
 
-Script PHP kecil buat baca file log akses server, lalu keluarin rekap dalam JSON. Nggak pakai framework atau Composer, cukup PHP 8.0 ke atas (gue tes di 8.4).
+Script PHP kecil buat baca file log akses server, lalu keluarin rekap dalam JSON. Nggak pakai framework atau Composer, cukup PHP 8.0 ke atas (saya tes di 8.4).
 
 ## Jalanin
 
